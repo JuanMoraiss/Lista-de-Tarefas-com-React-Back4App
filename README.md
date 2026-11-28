@@ -1,16 +1,23 @@
-# React + Vite
+# Lista de Tarefas com React e Back4App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Lista de tarefas feita em React (Vite) que guarda os dados no Back4App.
 
-Currently, two official plugins are available:
+## Funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Carrega as tarefas salvas ao abrir a página
+- Adiciona novas tarefas
+- Exclui tarefas
 
-## React Compiler
+## Tecnologias
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React com Vite
+- Back4App (API REST)
+- Vercel (publicação)
 
-## Expanding the ESLint configuration
+## Como rodar localmente
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Instale as dependências: `npm install`
+2. Copie o `.env.example` para `.env` e preencha com a sua Application ID e a sua REST API Key
+3. Rode o projeto: `npm run dev`
+
+Site publicado: https://listadetarefas-wheat.vercel.app
