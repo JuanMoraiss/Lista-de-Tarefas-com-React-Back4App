@@ -37,10 +37,14 @@ function adicionar() {
     .catch(erro => alert('Erro de rede: ' + erro.message));
 }
 
-  function excluir(id) {
-    fetch(`${URL}/${id}`, { method: 'DELETE', headers: HEADERS })
-      .then(() => setTarefas(atual => atual.filter(t => t.objectId !== id)));
-  }
+function excluir(id) {
+  fetch(`${URL}/${id}`, { method: 'DELETE', headers: HEADERS })
+    .then(r => {
+      if (!r.ok) throw new Error('não foi possível excluir');
+      setTarefas(atual => atual.filter(t => t.objectId !== id));
+    })
+    .catch(erro => alert('Erro ao excluir: ' + erro.message));
+}
 
   return (
     <div>
